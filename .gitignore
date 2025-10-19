@@ -1,0 +1,15 @@
+
+.venv/
+__pycache__/
+*.pyc
+
+back/data/*.db
+back/data/*.sqlite
+back/data/*.sqlite3
+
+node_modules/
+front/node_modules/
+.pnpm-store/
+
+.DS_Store
+.env
